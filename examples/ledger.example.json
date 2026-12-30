@@ -1,0 +1,43 @@
+{
+  "items": [
+    {
+      "name": "Example GPU notebook",
+      "provider": "Example Cloud",
+      "category": "compute",
+      "status": "verified",
+      "quota": "36 GPU-hours",
+      "expires_at": "",
+      "last_verified": "2026-01-01",
+      "waiting_since": "",
+      "next_action": "",
+      "url": "https://example.com/notebooks",
+      "notes": "Starts deducting time on launch; batch jobs first."
+    },
+    {
+      "name": "Example always-free VM",
+      "provider": "Example Cloud",
+      "category": "compute",
+      "status": "waiting",
+      "quota": "2 OCPU / 12 GB",
+      "expires_at": "",
+      "last_verified": "",
+      "waiting_since": "2026-01-01",
+      "next_action": "Finish card verification, then create the instance",
+      "url": "",
+      "notes": ""
+    },
+    {
+      "name": "Example API credits program",
+      "provider": "Example AI",
+      "category": "api-credits",
+      "status": "lead",
+      "quota": "unknown",
+      "expires_at": "",
+      "last_verified": "",
+      "waiting_since": "",
+      "next_action": "Read the official terms and check eligibility",
+      "url": "",
+      "notes": "Saw it in a post; not claimed, do not count as inventory."
+    }
+  ]
+}
